@@ -1,0 +1,6 @@
+{
+  title: 'Playwright Automation',
+  body: 'Learning REST API testing',
+  userId: 1,
+  id: 101
+}
